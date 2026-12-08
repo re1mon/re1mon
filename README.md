@@ -9,6 +9,7 @@ Practical Houdini tools, workflows, and explanations for artists and technical d
 - [HOS ARTWORK EXTRACTOR](https://github.com/re1mon/HOS_ARTWORK_EXTRACTOR) — portable Windows PDF artwork extraction tool with configurable detection modes and presets.
 - [HOS Houdini Privacy Cleaner](https://github.com/re1mon/HOS_HOUDINI_PRIVACY_CLEANER) — portable utility for removing personal and machine metadata from Houdini files before sharing.
 - [HOS HARVEST](https://github.com/re1mon/HOS_HARVEST_STANDALONE) — standalone movie reference and frame harvesting tool.
+- [HOS Material Library Manager](https://github.com/re1mon/HOS_Material_Library_Manager) — Houdini asset for organizing USD material libraries, generating thumbnails, and optionally synchronizing collections with ODTools.
 - [Houdini Oversimplified](https://volcano-jar-f61.notion.site/HOUDINI-OVER-SIMPLIFIED-HOS-3ad392019a5e80a48678e81cb47dfbd3) — Houdini learning resources and documentation.
 
 ## About
