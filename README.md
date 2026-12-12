@@ -11,6 +11,7 @@ Practical Houdini tools, workflows, and explanations for artists and technical d
 - [HOS HARVEST](https://github.com/re1mon/HOS_HARVEST_STANDALONE) — standalone movie reference and frame harvesting tool.
 - [HOS Material Library Manager](https://github.com/re1mon/HOS_Material_Library_Manager) — Houdini asset for organizing USD material libraries, generating thumbnails, and optionally synchronizing collections with ODTools.
 - [HOS PERFECT DARK](https://github.com/re1mon/HOS_Perfect_Dark) — Houdini workspace customization package with UI themes, desktop layouts, keyboard shortcuts, and production utilities.
+- [RE1MON ATLAS False Color](https://github.com/re1mon/RE1MON_ATLAS_FALSE_COLOR) — Eagle plugin suite for false color, IRE/HSL exposure analysis, and waveform scopes for cinematography.
 - [Houdini Oversimplified](https://volcano-jar-f61.notion.site/HOUDINI-OVER-SIMPLIFIED-HOS-3ad392019a5e80a48678e81cb47dfbd3) — Houdini learning resources and documentation.
 
 ## About
