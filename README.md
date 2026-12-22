@@ -25,8 +25,6 @@ The knowledge base covers everything from attributes, vector mathematics, VEX an
 
 I develop, test, document, release and maintain HOS on my own. I make no profit from the project; the tools and educational resources are shared freely with the community.
 
-**The tool is cool, but understanding is better.**
-
 [HOS knowledge base and resources](https://volcano-jar-f61.notion.site/HOUDINI-OVER-SIMPLIFIED-HOS-3ad392019a5e80a48678e81cb47dfbd3)
 
 ## Projects
